@@ -1,0 +1,22 @@
+{
+  "name": "hp-tracerled-control",
+  "version": "1.0.0",
+  "description": "Node.js port of HP Tracer LED control script",
+  "main": "hpomenrgb.js",
+  "scripts": {
+    "start": "node hpomenrgb.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "hp",
+    "led",
+    "hid",
+    "rgb",
+    "lighting"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-hid": "^2.1.2"
+  }
+}
